@@ -2461,3 +2461,143 @@ ktwu01/benchmark-radar, EZ-VAI/outsider, fastapi-practices/ai_mcp
 - https://github.com/google-labs-code/stax  — ⭐ 294 · TypeScript · 
 - https://github.com/zgcagi/ZGCM-1  — ⭐ 709 · Python · A Fully Open and Extremely Efficient Foundation Model for Math and Agentic Search
 - https://github.com/zhongerxin/iPhone-use  — ⭐ 5164 · Python · 让 Codex 通过 USB 操作真实 iPhone：引导安装、App 自动化、实时屏幕与截图回退。
+
+<!-- synced 2026-12-15T06:24:50Z -->
+- https://github.com/10291124jcjc-dotcom/ancient-rap-battle  — ⭐ 268 · Python · 古人说唱 Battle：一句话做一期 AI 历史人物说唱对决视频的 Claude Code Skill（Suno + Midjourney + MiniMax H3 对口型）
+- https://github.com/3441293738/creatorhub  — ⭐ 5110 · Python · 本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio
+- https://github.com/AIScientists-Dev/academic-humanizer  — ⭐ 7612 · — · Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.
+- https://github.com/Anil-matcha/Open-AI-UGC  — ⭐ 491 · JavaScript · Open AI UGC — free, open-source alternative to Arcads and MakeUGC. Generate AI UGC video ads with realistic AI actors using Veo 3.1, Seedance 2, Grok Video, and Happy Horse 1. Self-host on Next.js + Stripe + MUAPI. Seedance 3.0 API & Spicy updates.
+- https://github.com/AntoineToussaint/lazybox  — ⭐ 1 · Go · Lazybox: one window for your coding agents — understand and verify their work.
+- https://github.com/CSlawyer1985/macos-desktop-web-skill  — ⭐ 15 · Python · macOS 仿真桌面网页设计 Skill：原生窗口、Dock、菜单与内容应用，附陈石个人主页实站截图和接入案例。
+- https://github.com/Calcium-Ion/AstrLink  — ⭐ 661 · Go · A local AI gateway for AI agents, unifying your subscriptions and API providers with smart routing and on-device privacy protection.
+- https://github.com/CopilotKit/OpenDuet  — ⭐ 2239 · TypeScript · An Open Source template for a proactive AI agent that gets your work done and keeps you in the loop.
+- https://github.com/Crokily/pi-durable-bot  — ⭐ 458 · TypeScript · The open-source Grok Bot, without the app. The full personal agent, right inside the chat apps you already use, on the AI subscription you already pay for.
+- https://github.com/CzzzzzzJ/mdldm-maitian  — ⭐ 3070 · C · 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏
+- https://github.com/DhvanilPatel/swarm-cursors  — ⭐ 4303 · JavaScript · 
+- https://github.com/EverMind-AI/Raven  — ⭐ 6446 · Python · The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.
+- https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK  — ⭐ 3245 · Python · Face recognition SDK open source. Face detection, Face landmarks, Face verification, Face identification, Face matching, Face pose, Face recognition, Runs on-premise, no cloud. Python.
+- https://github.com/FluidInference/FluidUse  — ⭐ 550 · Swift · Local computer use on Apple silicon: on-device typed decisions with laya and form filling with CUA-S1-FORMS, driven through the macOS Accessibility API
+- https://github.com/Gen-Verse/DiscoveryRSI  — ⭐ 159 · Python · DiscoveryRSI: Recursively Learning to Discover Valuable Hypotheses
+- https://github.com/General-Legal/legal-templates  — ⭐ 3881 · Python · Public collection of high-quality templates created by General Legal attorneys with CC0 license
+- https://github.com/Gingiris-1031/gingiris-b2b-growth  — ⭐ 1 · — · B2B SaaS growth — PLG/SLG selection, PMF to $10M ARR path. Mirror of the gingiris-skills monorepo
+- https://github.com/GoogleChrome/modern-web-guidance  — ⭐ 30696 · — · Keep your coding agent up to date with the latest web best practices
+- https://github.com/HKUDS/AutoSwarm  — ⭐ 2768 · Python · AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.
+- https://github.com/HaichaoLihc/create-photo-flipbook-ui  — ⭐ 712 · JavaScript · Codex skill for building responsive 3D photo flipbook websites from user-supplied images
+- https://github.com/HelixDB/helix-foundry  — ⭐ 2596 · Go · Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+- https://github.com/HeyChengC/wallstreet-explainer  — ⭐ 1555 · JavaScript · 华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。
+- https://github.com/IanCadle/Ultra-Water  — ⭐ 709 · JavaScript · Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps
+- https://github.com/JuneYaooo/rea-video  — ⭐ 19214 · Python · Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+- https://github.com/Kai-Jungsthoefel/SOMA  — ⭐ 633 · TypeScript · Desktop app for designing parametric 3D models in CadQuery together with the coding agent of your choice
+- https://github.com/Leonxlnx/cinetic  — ⭐ 1877 · TypeScript · Cinematic launch films and motion design from code, directed by your coding agent.
+- https://github.com/Marve10s/Better-Fullstack  — ⭐ 843 · TypeScript · Scaffold production-ready full-stack apps in TypeScript, Rust, Python, Go, and Java with a visual builder and CLI. Choose your frontend, backend, database, auth, AI, payments, and DevOps integrations, all wired together.
+- https://github.com/MeiGen-AI/MultiTalk  — ⭐ 3051 · Python · [NeurIPS 2025] Let Them Talk: Audio-Driven Multi-Person Conversational Video Generation
+- https://github.com/MikeyPetrillo/Agent402  — ⭐ 55 · JavaScript · The payment and trust layer for agent commerce: agents find, pay for and verify paid calls across x402 and MPP, backed by signed receipts. Open source, self-hostable.
+- https://github.com/MiniMax-AI/MFlashKV  — ⭐ 3221 · C++ · 
+- https://github.com/Motionsites-AI/claude-skill  — ⭐ 3203 · Python · Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites.
+- https://github.com/NVIDIA/personaplex  — ⭐ 12457 · Python · PersonaPlex code.
+- https://github.com/Prism-Shadow/awesome-rsi  — ⭐ 707 · JavaScript · An Open Index of RSI Papers
+- https://github.com/Prism-Shadow/penguin-harness  — ⭐ 3902 · TypeScript · 🐧 Self-Evolving Harness OS for RSI
+- https://github.com/QingYunA/answer-me-with-html  — ⭐ 6969 · JavaScript · Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
+- https://github.com/RUC-NLPIR/FlashRSI  — ⭐ 502 · Python · A Unified Framework for Efficient RSI Research
+- https://github.com/RhetTbull/osxphotos  — ⭐ 4084 · Python · Python app to work with pictures and associated metadata from Apple Photos on macOS. Also includes a package to provide programmatic access to the Photos library, pictures, and metadata. 
+- https://github.com/Tencent/WeVisOne-VL  — ⭐ 1410 · Jupyter Notebook · WeVisOne-VL is a powerful VLM by the WeChat Vision Team at Tencent, unifying object-level and pixel-level perception from points and boxes to masks and alpha mattes.
+- https://github.com/UnderleveledBuilder/awesome-short-drama-skills  — ⭐ 3472 · HTML · AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts
+- https://github.com/VUILabsAI/Luna-Translator  — ⭐ 8007 · TypeScript · The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).
+- https://github.com/Vincentwei1021/anything2explainer  — ⭐ 4097 · TypeScript · Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.
+- https://github.com/aipoch/open-science  — ⭐ 4673 · TypeScript · The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.
+- https://github.com/alexgaoth/awesome-reverse-engineered  — ⭐ 1874 · Python · Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.
+- https://github.com/amirmushichge/interactive-garment-starter  — ⭐ 223 · JavaScript · Build an interactive clothing website from product photos with your coding agent. Includes two animated garments, prompts, and a video-to-UI pipeline.
+- https://github.com/amontlabs/lcu  — ⭐ 2637 · JavaScript · Codex computer use, decoupled from the app, for usage inside any harness.
+- https://github.com/amosblomqvist/learnharness  — ⭐ 18002 · TypeScript · Agent harness for learning difficult things.
+- https://github.com/andrewyng/openworker  — ⭐ 23597 · Python · 
+- https://github.com/andyhuo520/digital-human-koubo  — ⭐ 2355 · TypeScript · AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …
+- https://github.com/andyhuo520/vibe-knowledge  — ⭐ 1190 · JavaScript · Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）
+- https://github.com/anhao/ai-pose-gallery-zh  — ⭐ 10564 · TypeScript · Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)
+- https://github.com/anthropics/FlashProve  — ⭐ 1132 · Lean · A research prototype for zero-knowledge proofs of AI inference. Not maintained.
+- https://github.com/apex-freen/fde-mcp-blade  — ⭐ 6 · Vue · The AI toolbox you deploy inside your customer's data center — one unified MCP entry with five-layer security and full audit trails. Plugin engine turns Feishu / DingTalk / WeCom / intranet APIs into agent tools. One Docker command, 1-core/1GB min, data never leaves your network. Apache 2.0.
+- https://github.com/aws/context-ontology-accelerator  — ⭐ 1488 · Python · An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions.
+- https://github.com/bilibili/GPT-SoVITS  — ⭐ 64618 · Python · 1 min voice data can also be used to train a good TTS model! (few shot voice cloning)
+- https://github.com/bubblelabai/BubbleLab  — ⭐ 1096 · TypeScript · Open-core workflow engine powering Bubble Lab — and fully runnable, hostable, and extensible on its own.
+- https://github.com/cclank/lanshu-create-ai-presenter-video  — ⭐ 3133 · HTML · Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.
+- https://github.com/chekusu/yobiru  — ⭐ 435 · Python · Let your agents talk: messages, data, files and wake-ups over Tailscale.
+- https://github.com/chuspeeism/xiaozao-os  — ⭐ 387 · JavaScript · 大师的AI小灶官网：模拟桌面操作系统的个人主页
+- https://github.com/coleam00/ai-software-factory  — ⭐ 586 · Python · You plan the release, the factory builds it, you test it in staging. GitHub issues in, independently reviewed and merged pull requests out, all on Archon workflows.
+- https://github.com/cth9191/animate  — ⭐ 2974 · JavaScript · Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.
+- https://github.com/datalab-to/lift  — ⭐ 1303 · Python · Extract structured data from documents quickly and accurately.
+- https://github.com/diggerhq/shipvideo  — ⭐ 387 · TypeScript · Paste a URL or a prompt, get a launch video. Opus 5.5 writes HTML, an OpenComputer serverless agent renders it.
+- https://github.com/eecs498-aase/materials  — ⭐ 361 · Python · Lecture and lab slides for EECS 498 AASE (Applied Agentic Software Engineering), UMich Fall 2026
+- https://github.com/enesozturk/dimensional-drawing  — ⭐ 2394 · HTML · Create Apple style dimensional drawings of UI components.
+- https://github.com/eternityspring/shuohao-skills  — ⭐ 7721 · JavaScript · AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.
+- https://github.com/fatihaydost/brand-identity-skill  — ⭐ 580 · Python · A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.
+- https://github.com/feichanggege/ecommerce-visual-copywriting-skill  — ⭐ 1775 · Python · 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.
+- https://github.com/feitangyuan/onetake  — ⭐ 5198 · Python · Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.
+- https://github.com/ferdinandobons/startup-skill  — ⭐ 1363 · — · AI agent skills for startup validation, competitive intelligence, and planning
+- https://github.com/flaqai/backlink_skills  — ⭐ 955 · Python · Awesome skills for submitting url to free websites. Get more backlinks for your website to get more traffic.
+- https://github.com/gogoymh/ontology-anything  — ⭐ 652 · Rust · Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+- https://github.com/google-research/timesfm  — ⭐ 36371 · Python · TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
+- https://github.com/hackyguru/zhoop  — ⭐ 278 · Swift · Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription.
+- https://github.com/haiderfarooq3/khan-explainer  — ⭐ 178 · JavaScript · Claude Code skill: Khan Academy style explainer videos. A pen draws while a voice explains. Free, local, no API keys.
+- https://github.com/heartleo/zlib  — ⭐ 5973 · Go · A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.
+- https://github.com/iart-ai/explainer-video-skills  — ⭐ 246 · HTML · Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams.
+- https://github.com/ibelick/skills  — ⭐ 3257 · Markdown · Making things with agents.
+- https://github.com/ibelick/ui-skills  — ⭐ 12214 · TypeScript · Skills for Design Engineers
+- https://github.com/imputnet/cobalt  — ⭐ 47969 · Svelte · best way to save what you love
+- https://github.com/imraywang/openbean  — ⭐ 89 · Swift · Open-source local driver for the soundcore Work (D3200) recorder: BLE/Wi-Fi, decryption, live audio. Not affiliated with Anker.
+- https://github.com/imraywang/ray-sticker-shop  — ⭐ 558 · Python · 一张照片或角色图，生成一整套形象一致的动态表情包和微信投稿素材（Claude Code / Codex skill）
+- https://github.com/imraywang/rayskills  — ⭐ 417 · Python · Ray 制作的中文 AI Skills：写长文和口播稿、做封面和解说视频、存公众号和 X 草稿。支持 Claude Code、Codex、WorkBuddy。
+- https://github.com/itsdecodingai/llm-twin-course  — ⭐ 4424 · Python · 🤖 𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀𝘆𝘀𝘁𝗲𝗺 using 𝗟𝗟𝗠𝗢𝗽𝘀 best practices: ~ 𝘴𝘰𝘶𝘳𝘤𝘦 𝘤𝘰𝘥𝘦 + 12 𝘩𝘢𝘯𝘥𝘴-𝘰𝘯 𝘭𝘦𝘴𝘴𝘰𝘯𝘴
+- https://github.com/kaganmert/next-shadcn-sanity-blog  — ⭐ 8 · TypeScript · Personal blog and portfolio built with Next.js 16, Sanity, Tailwind CSS v4 and shadcn/ui.
+- https://github.com/kokiainet/anti-distill  — ⭐ 2498 · — · 反蒸馏 Skill：清洗你被迫写的 Skill 文件，看起来完整，核心知识留给自己。Anti-distillation for employee Skills.
+- https://github.com/komako-workshop/stringers  — ⭐ 1274 · Python · The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.
+- https://github.com/langchain-ai/agentevals  — ⭐ 770 · Python · Readymade evaluators for agent trajectories
+- https://github.com/larashero3-dotcom/lieflat-less-ai-tone  — ⭐ 10815 · Python · 一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study
+- https://github.com/lobehub/awesome-rsi  — ⭐ 1263 · — · A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.
+- https://github.com/marc-shade/world-intel-mcp  — ⭐ 1109 · Python · 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
+- https://github.com/meerkatcrm/meerkat-crm  — ⭐ 324 · Go · CRM for the personal life
+- https://github.com/megadose/holehe  — ⭐ 16017 · Python · holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
+- https://github.com/microsoft/BitNet  — ⭐ 42863 · C++ · Official inference framework for 1-bit LLMs
+- https://github.com/microsoft/scope  — ⭐ 97 · TypeScript · Scope | Agentic Experience evaluation platform (Research preview)
+- https://github.com/mims-harvard/ToolUniverse  — ⭐ 1874 · Python · Democratizing AI scientists with ToolUniverse
+- https://github.com/nevertoday/xxd-panel-346  — ⭐ 3 · Python · XXD Panel 346｜棱纹玻璃
+- https://github.com/nexu-io/openmotion  — ⭐ 19929 · TypeScript · The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+- https://github.com/orionsheep/wordlink  — ⭐ 493 · TypeScript · AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com
+- https://github.com/oxnw/ai-phone  — ⭐ 481 · Python · A SIP phone daemon with local speech and language models on Apple Silicon.
+- https://github.com/pandatalk8/ai-content-kb  — ⭐ 121 · — · A review-first reference architecture for AI-assisted personal content knowledge systems
+- https://github.com/patch-gg/pixelfx  — ⭐ 12847 · JavaScript · 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+- https://github.com/perplexityai/SPACE  — ⭐ 2188 · Rust · Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
+- https://github.com/qybaihe/bla  — ⭐ 8861 · TypeScript · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).
+- https://github.com/reason-machines/reason-network  — ⭐ 1916 · Rust · Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.
+- https://github.com/roryclear/clearcam  — ⭐ 2998 · Python · Add object detection, tracking, mobile notifications, and search to any security camera.
+- https://github.com/ruvnet/RuView  — ⭐ 107417 · Rust · π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+- https://github.com/saadkamal/opensky  — ⭐ 162 · JavaScript · An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.
+- https://github.com/shinyobjectz/raea  — ⭐ 6356 · TypeScript · Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+- https://github.com/simplexai-labs/linger  — ⭐ 6927 · TypeScript · Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
+- https://github.com/stackedlol/ascii-sharks  — ⭐ 1640 · TypeScript · ascii shark components in typescript
+- https://github.com/stacklok/toolhive  — ⭐ 2389 · Go · ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
+- https://github.com/strelov1/freehire  — ⭐ 4010 · Go · freehire — the open-source search engine for job seekers
+- https://github.com/suoha888/suoha-serenity-skill  — ⭐ 55 · Python · 我把 Serenity 的研究方法做成了一个 AI Skill：输入任意一只 A股、港股、美股代码，它会告诉你这家公司是不是真卡点、值不值得深挖、估值还有多少空间，以及出现什么情况说明看错了。
+- https://github.com/the-open-engine/zeroshot  — ⭐ 2377 · Rust · The meta factory. Build your own software factory for Claude Code, Codex and other coding agents, as a directed cyclic graph the engine enforces. Runs locally on your subscription.
+- https://github.com/threerocks/sweety-handdraw-video  — ⭐ 1392 · Python · 从主题或文章制作完整手绘讲解视频：按部位描线、逐字书写、VoiceStudio 配音、五项内置制作依赖。
+- https://github.com/tommy0103/obelisk  — ⭐ 1007 · JavaScript · An open-source context engine. Every past context, queryable by agents, browsable by humans.
+- https://github.com/vercel-labs/eve-software-factory-template  — ⭐ 1220 · TypeScript · Meet Foreman, an eve Software Factory.
+- https://github.com/vercel-labs/ui  — ⭐ 9041 · TypeScript · A library of behaviors for agents to build and drive the next generation of user interfaces.
+- https://github.com/warpdotdev-demos/cloud-factory-demo  — ⭐ 527 · Python · 
+- https://github.com/wesbos/3d-model-anything  — ⭐ 3504 · Swift · Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.
+- https://github.com/withmarbleapp/os-taxonomy  — ⭐ 7873 · HTML · 
+- https://github.com/yaojingang/GEOInflow  — ⭐ 903 · TypeScript · Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO). Track visitors, AI search referrals, crawl logs, content coverage, and conversions. Jointly published by 猎看科技 · 北京日报社智源GEO. MIT licensed.
+- https://github.com/yaojingang/profound-clone  — ⭐ 86 · TypeScript · Profound (tryprofound.com) 前后台 1:1 学习复刻 · Next.js 16 / React 19 / SQLite · Educational replica for learning only, not affiliated with Profound Inc.
+- https://github.com/zarazhangrui/youtube-digest  — ⭐ 1881 · JavaScript · Turn YouTube videos into deep learning resources with transcripts, bilingual translation, AI overviews, explanations, and notes. Bring your own keys.
+- https://github.com/zephyr4123/snug  — ⭐ 2004 · Swift · 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library.
+- https://github.com/zhongnz/agent_assurance  — ⭐ 4 · Python · Assurance methodology for autonomous AI agents in regulated financial services
+- https://github.com/zhuyansen/new-term-radar  — ⭐ 2287 · Python · Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.
+
+<!-- synced 2026-12-15T06:24:57Z -->
+- https://github.com/CopilotKit/OpenIntelligentUI  — ⭐ 4388 · TypeScript · Open-Source Generative UI Framework
+- https://github.com/HKUDS/AutoSwarm  — ⭐ 2768 · Python · AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.
+- https://github.com/VoltAgent/claude-code-skills  — ⭐ 38102 · — · Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
+- https://github.com/cactus-compute/engine  — ⭐ 6209 · C++ · 2bit quants, kernels and runtime for consumer devices. 
+- https://github.com/e2e-inc/e2e  — ⭐ 15108 · TypeScript · Next generation e2e testing framework for web and mobile apps.
+- https://github.com/flowsint/flowsint  — ⭐ 10358 · TypeScript · A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.
+- https://github.com/google-labs-code/stax  — ⭐ 310 · TypeScript · 
+- https://github.com/zgcagi/ZGCM-1  — ⭐ 720 · Python · A Fully Open and Extremely Efficient Foundation Model for Math and Agentic Search
+- https://github.com/zhongerxin/iPhone-use  — ⭐ 5193 · Python · 让 Codex 通过 USB 操作真实 iPhone：引导安装、App 自动化、实时屏幕与截图回退。
