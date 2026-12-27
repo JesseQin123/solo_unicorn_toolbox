@@ -1,15 +1,10 @@
 name: Sync starred repos
 
-# Pulls the latest public stars for each configured GitHub account and appends
-# any newly starred repos to inbox.md (and refreshes data/stars.json).
-#
+# Merge public stars by repository ID and regenerate both catalogs.
 # Schedule: every Monday at 09:00 UTC. Change the cron below to '0 9 * * *' for
 # daily runs. You can also trigger this manually from the Actions tab.
 #
-# Auth: uses the workflow's GITHUB_TOKEN, which is enough to read public stars
-# via `users/<name>/starred`. To pick up *private* stars, create a PAT with the
-# `read:user` scope, save it as a repo secret named STARS_PAT, and the workflow
-# will prefer it automatically.
+# Only public entries are eligible for this public catalog.
 
 on:
   schedule:
@@ -36,28 +31,33 @@ jobs:
 
       - name: Sync stars for each account
         env:
+          REQUESTED_ACCOUNTS: ${{ github.event.inputs.accounts }}
           GH_TOKEN: ${{ secrets.STARS_PAT || secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          accounts="${{ github.event.inputs.accounts }}"
+          accounts="$REQUESTED_ACCOUNTS"
           if [ -z "$accounts" ]; then
             accounts="JesseQin123 jesseqin-kamiwaza"
           fi
-          for u in $accounts; do
+          read -r -a users <<< "$accounts"
+          for u in "${users[@]}"; do
             echo "::group::Syncing $u"
             scripts/sync-stars.sh "$u"
             echo "::endgroup::"
           done
 
+      - name: Verify catalog
+        run: python3 -m unittest discover -s tests
+
       - name: Commit & push if changed
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain inbox.md data/stars.json)" ]; then
+          if [ -z "$(git status --porcelain inbox.md data/stars.json data/manifest.json README.md README.zh-CN.md)" ]; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add inbox.md data/stars.json
+          git add inbox.md data/stars.json data/manifest.json README.md README.zh-CN.md
           git commit -m "chore: weekly star sync ($(date -u +%Y-%m-%d))"
           git push

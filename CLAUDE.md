@@ -6,8 +6,7 @@ A personal aggregator of GitHub tools, tutorials, and resources collected
 across **GitHub stars, Twitter bookmarks, 小红书 (Xiaohongshu) collections** and
 other channels. The goal is one place to look up "where did I save that tool?"
 
-The user (`JesseQin123` on GitHub) curates 12 top-level categories. As of v1
-the catalog is 211 repos sourced entirely from `gh api user/starred`.
+The user (`JesseQin123` on GitHub) curates 12 top-level categories. Counts come from the generated READMEs.
 
 ## Layout
 
@@ -22,7 +21,7 @@ solo_unicorn_toolbox/
 │   └── manifest.json      # Per-repo: {category, subcategory, zh description}
 ├── scripts/
 │   ├── build-readme.py    # Generates both READMEs from data/
-│   ├── sync-stars.sh      # Pulls latest stars from GitHub → diff → inbox.md
+│   ├── sync-stars.sh      # Refreshes public stars and regenerates the catalog
 │   └── enrich-inbox.sh    # Fetches metadata for URLs in inbox.md
 ├── CLAUDE.md              # This file
 └── LICENSE
@@ -47,14 +46,20 @@ scripts/sync-stars.sh                 # authenticated user
 scripts/sync-stars.sh <username>      # public stars for any user
 ```
 
-Refreshes `data/stars.json` and appends repos newly starred since the last
-sync to `inbox.md` under "## Newly starred". Then follow the flow above.
+The Monday sync merges public entries by numeric repository ID. Historical names
+remain in the aliases field of data/stars.json. A name reused by a different ID
+stops the sync for manual review. Existing editorial choices take precedence.
+New entries receive a provisional category with an English description fallback.
+The review queue is regenerated inside inbox.md markers. Keep manual notes outside.
+To finish review, edit the category, subcategory and zh in data/manifest.json,
+remove the provisional key, then run python3 scripts/build-readme.py.
+No accounts are unstarred. Do not add private repo data to this public index.
 
-This is also automated: `.github/workflows/sync-stars.yml` runs every Monday
-at 09:00 UTC (and on manual `workflow_dispatch`), syncs both `JesseQin123` and
-`jesseqin-kamiwaza`, and commits any changes back to `main`. Switch the cron
-to `'0 9 * * *'` for daily. Uses `GITHUB_TOKEN` for public stars; for private
-stars, add a `STARS_PAT` secret with `read:user` scope.
+The weekly workflow refreshes stars, categories, inbox and both READMEs.
+The date in data/activity.json is independent of the weekly star sync.
+Generate a fresh activity sample on demand with python3 scripts/refresh-activity.py
+and rebuild. This requires authenticated gh, adequate API budget and a full checkout.
+Run python3 -m unittest discover -s tests before publishing.
 
 ### 3. Re-classify or rewrite a description
 
@@ -74,7 +79,7 @@ entries in `data/manifest.json` to use the new id. Re-run the build script.
   English README; the Chinese version of `manifest.json[*].zh` is shown in the
   Chinese README. Keep tech terms (Claude Code, RAG, Next.js, MCP, etc.) in
   English even inside Chinese sentences to avoid ambiguity.
-- **Sorting**: entries within a (sub)category are sorted by stargazers
+- **Sorting**: entries within a (sub)category use review priority, then stars
   descending — handled automatically by `build-readme.py`.
 - **Archived repos**: marked ⚠️ next to the repo link.
 
@@ -91,4 +96,4 @@ diff /tmp/all.txt /tmp/manifest.txt   # empty = full coverage
 - Twitter bookmarks auto-fetch (could integrate `ythx-101/x-tweet-fetcher`)
 - Static site / web view (search, filter by topic/lang)
 - Personal rating + status ("已用过 / 想试试 / 仅收藏")
-- Activity stats ("本月新增", "已 archived 但仍 listed")
+- Longitudinal activity trends across multiple snapshots
