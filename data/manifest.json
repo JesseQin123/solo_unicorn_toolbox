@@ -339,6 +339,12 @@
     "subcategory": "components",
     "zh": "开源的、动画化、可交互、可定制的 React 组件集合"
   },
+  "DaxPerera/after-effects-mcp": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
+  },
   "DestinyLinker/MingLi-Bench": {
     "category": "misc",
     "subcategory": "personal-projects",
@@ -369,6 +375,12 @@
     "category": "ai-agents",
     "subcategory": "agent-platforms",
     "zh": "本地优先的 AI 工作台，集成多 Agent 对话、编码辅助与 LLM 管理的 Ekko Studio（基于 Vue3）。"
+  },
+  "EL4CTEO/blender-skills": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
   },
   "EZ-VAI/outsider": {
     "category": "ai-agents",
@@ -540,6 +552,12 @@
     "subcategory": "ai-toolkit",
     "zh": "将任意软件封装为 agent 原生 CLI 接口的统一工具套件，让 AI agent 可无缝发现、学习和调用任意工具。"
   },
+  "HKUDS/DeepTutor": {
+    "category": "rag-kg-memory",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "HKUDS/LightRAG": {
     "category": "rag-kg-memory",
     "subcategory": null,
@@ -574,6 +592,12 @@
     "category": "multimedia",
     "subcategory": "video",
     "zh": "YouTube 与短视频自动化的零私有数据框架，基于 CapCut JSON + ffmpeg 工具链，内含新手引导问卷。"
+  },
+  "HarleyCoops/Math-To-Manim": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
   },
   "HelixDB/helix-foundry": {
     "category": "rag-kg-memory",
@@ -615,6 +639,12 @@
     "subcategory": null,
     "zh": "11 个免费 Claude skills：逆向工程任意 App、重建实现、自动测试 Bug 并修复用户痛点，MIT 开源。"
   },
+  "Jakeschincariol/youtube-agent-skill": {
+    "category": "skills-mcp",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "Jeevan-kumar-Raj/Grokking-System-Design": {
     "category": "tutorials",
     "subcategory": "system-design",
@@ -629,6 +659,12 @@
     "category": "misc",
     "subcategory": "personal-projects",
     "zh": "你自己的项目（暂无描述）"
+  },
+  "JesseQin123/solo_unicorn_toolbox": {
+    "category": "tutorials",
+    "provisional": true,
+    "subcategory": "awesome-lists",
+    "zh": ""
   },
   "JuneYaooo/rea-video": {
     "category": "multimedia",
@@ -856,6 +892,12 @@
     "subcategory": "astro",
     "zh": "用 Astro 构建的新闻网站"
   },
+  "NVIDIA-NeMo/Curator": {
+    "category": "backend-infra",
+    "provisional": true,
+    "subcategory": "ai-toolkit",
+    "zh": ""
+  },
   "NVIDIA-NeMo/Guardrails": {
     "category": "backend-infra",
     "subcategory": "ai-toolkit",
@@ -866,15 +908,39 @@
     "subcategory": null,
     "zh": "隔离环境中的桌面任务研究"
   },
+  "NVIDIA/NeMo-Retriever": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "NVIDIA/auto-ontology": {
     "category": "rag-kg-memory",
     "subcategory": null,
     "zh": "NVIDIA 出品的语义图推理 Python 框架，为 LLM 和 agent 工作流构建图式推理层，实现确定性查询生成与可解释 AI。"
   },
+  "NVIDIA/cuopt": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
+  "NVIDIA/garak": {
+    "category": "backend-infra",
+    "provisional": true,
+    "subcategory": "ai-toolkit",
+    "zh": ""
+  },
   "NVIDIA/personaplex": {
     "category": "multimedia",
     "subcategory": "audio",
     "zh": "语音对话研究"
+  },
+  "NVlabs/nanolize": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
   },
   "NahimNasser/pu": {
     "category": "backend-infra",
@@ -1096,6 +1162,12 @@
     "subcategory": "personal-projects",
     "zh": "紫微斗数开源排盘引擎，基于倪海夏《天纪》体系，含完整四化系统与格局知识库。"
   },
+  "RezAIT00/agent-demos": {
+    "category": "ai-agents",
+    "provisional": true,
+    "subcategory": "generic",
+    "zh": ""
+  },
   "RhetTbull/osxphotos": {
     "category": "kb-productivity",
     "subcategory": "note",
@@ -1135,6 +1207,12 @@
     "category": "misc",
     "subcategory": "lifestyle",
     "zh": "🏋 现代开源健身教练平台：制定计划、跟踪进度、查询动作库"
+  },
+  "SourceWeft/SourceWeft": {
+    "category": "rag-kg-memory",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "StarTrail-org/LEANN": {
     "category": "rag-kg-memory",
@@ -1356,6 +1434,12 @@
     "subcategory": null,
     "zh": "SAG：将知识转化为宇宙图谱的图式知识引擎"
   },
+  "a2ui-project/a2ui": {
+    "category": "ai-agents",
+    "provisional": true,
+    "subcategory": "generic",
+    "zh": ""
+  },
   "abhigyanpatwari/GitNexus": {
     "category": "rag-kg-memory",
     "subcategory": null,
@@ -1395,6 +1479,12 @@
     "category": "skills-mcp",
     "subcategory": null,
     "zh": "Build and run agents you can see, understand and trust."
+  },
+  "agentthink/terratwin-skill": {
+    "category": "skills-mcp",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "ai-job-search-dev/ai-job-search": {
     "category": "finance-career",
@@ -1555,6 +1645,12 @@
     "category": "multimedia",
     "subcategory": "image",
     "zh": "基于 fal AI 与 Nanobanana 的 Photoshop 风格图像工作室"
+  },
+  "andrewalumkal/VisualLearning.Skill": {
+    "category": "skills-mcp",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "andrewyng/openworker": {
     "category": "ai-agents",
@@ -1737,6 +1833,12 @@
     "subcategory": null,
     "zh": "用 AI 将《史记》77 万字转化为包含 14,065 个实体、3,198 个事件的交互式知识图谱，提供可复用的「代理本体论」方法论。"
   },
+  "bendlang/bend": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "better-auth/better-icons": {
     "category": "skills-mcp",
     "subcategory": null,
@@ -1786,6 +1888,12 @@
     "category": "tutorials",
     "subcategory": "llm-cn",
     "zh": "《深入理解 AI Agent：设计原理与工程实践》开源图书，含全书正文、PDF 与配套代码"
+  },
+  "boraiks/illustrate": {
+    "category": "skills-mcp",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "bradautomates/claude-video": {
     "category": "skills-mcp",
@@ -1937,6 +2045,12 @@
     "subcategory": "agent-platforms",
     "zh": "基于 Cloudflare Workers 的 AI Agent 工作空间，支持文档创建、应用构建与 Agent 执行，融合企业上下文与系统。"
   },
+  "cn-vhql/StoryCraft": {
+    "category": "ai-agents",
+    "provisional": true,
+    "subcategory": "generic",
+    "zh": ""
+  },
   "cocoindex-io/cocoindex": {
     "category": "rag-kg-memory",
     "subcategory": null,
@@ -2046,6 +2160,12 @@
     "category": "multimedia",
     "subcategory": "image",
     "zh": "图片背景移除工具"
+  },
+  "data-privacy-stack/presidio": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "dataPro-lgtm/fde-interview-fieldbook": {
     "category": "finance-career",
@@ -2176,6 +2296,12 @@
     "category": "skills-mcp",
     "subcategory": null,
     "zh": "dontbesilent 的商业诊断 Skills，供 AI coding agent 作为商业分析工具调用。"
+  },
+  "doorlessai/stickman-video-director": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
   },
   "draco-agent/tech-news-digest": {
     "category": "misc",
@@ -2452,6 +2578,12 @@
     "subcategory": "components",
     "zh": "Galacean Effects：高性能 Web 动画效果运行时，支持粒子特效与复杂动画渲染"
   },
+  "gaopengbin/geo-downloader": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "garrytan/gbrain": {
     "category": "ai-agents",
     "subcategory": "openclaw-hermes",
@@ -2542,6 +2674,12 @@
     "subcategory": null,
     "zh": "多格式材料抽取实体、关系及证据"
   },
+  "goldmansachs/gs-quant": {
+    "category": "finance-career",
+    "provisional": true,
+    "subcategory": "finance",
+    "zh": ""
+  },
   "google-ai-edge/mediapipe": {
     "category": "multimedia",
     "subcategory": "video",
@@ -2609,10 +2747,34 @@
     "subcategory": "system-design",
     "zh": "Google 工程实践文档，包含 Google 代码审查规范与工程最佳实践。"
   },
+  "google/filament": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "google/langextract": {
     "category": "backend-infra",
     "subcategory": "ai-toolkit",
     "zh": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization."
+  },
+  "google/magika": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
+  "google/meridian": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
+  "google/or-tools": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "googleworkspace/cli": {
     "category": "kb-productivity",
@@ -3369,6 +3531,12 @@
     "subcategory": null,
     "zh": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory."
   },
+  "meowsora/bloub": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
+  },
   "meta/astryx": {
     "category": "frontend",
     "subcategory": "components",
@@ -3444,6 +3612,12 @@
     "subcategory": "agent-platforms",
     "zh": "Integrate cutting-edge LLM technology quickly and easily into your apps"
   },
+  "microsoft/table-transformer": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "documents-slides",
+    "zh": ""
+  },
   "mihail911/modern-software-dev-assignments": {
     "category": "tutorials",
     "subcategory": "context-vibe",
@@ -3514,6 +3688,12 @@
     "subcategory": null,
     "zh": "Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)"
   },
+  "modelscope/FunASR": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "audio",
+    "zh": ""
+  },
   "modelscope/FunClip": {
     "category": "multimedia",
     "subcategory": "video",
@@ -3548,6 +3728,12 @@
     "category": "rag-kg-memory",
     "subcategory": null,
     "zh": "Powerful RDF Knowledge Graph Generation with RML Mappings"
+  },
+  "motiful/product-shots": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "image",
+    "zh": ""
   },
   "motion-canvas/motion-canvas": {
     "category": "multimedia",
@@ -3744,6 +3930,12 @@
     "subcategory": "build-your-own",
     "zh": "OpenAI 数学研究仓库：用 Lean 4 形式化验证数学定理，推动 AI 自动化数学研究。"
   },
+  "openai/openai-live-esp32": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "audio",
+    "zh": ""
+  },
   "openai/symphony": {
     "category": "ai-agents",
     "subcategory": "multi-orchestration",
@@ -3849,6 +4041,12 @@
     "subcategory": "openclaw-hermes",
     "zh": "Paperclip：零员工公司的开源编排框架"
   },
+  "paperless-ngx/paperless-ngx": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "documents-slides",
+    "zh": ""
+  },
   "papers-we-love/papers-we-love": {
     "category": "tutorials",
     "subcategory": "awesome-lists",
@@ -3883,6 +4081,12 @@
     "category": "backend-infra",
     "subcategory": "self-host",
     "zh": "隔离代码执行环境"
+  },
+  "petergpt/cpp-3d-styles": {
+    "category": "multimedia",
+    "provisional": true,
+    "subcategory": "video",
+    "zh": ""
   },
   "petergyang/no-ai-slop": {
     "category": "skills-mcp",
@@ -3933,6 +4137,12 @@
     "category": "multimedia",
     "subcategory": "documents-slides",
     "zh": "Open-Source AI Presentation Generator and API (Gamma, Beautiful AI, Decktopus Alternative)"
+  },
+  "pretzelai/openlingo": {
+    "category": "misc",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
   },
   "punkpeye/awesome-mcp-servers": {
     "category": "tutorials",
@@ -4449,6 +4659,12 @@
     "subcategory": null,
     "zh": "AI agent skill：证明并移除代码库的意外复杂度，同时不破坏现有行为，适用于 Codex、Claude Code 等。"
   },
+  "tu95/Skypro": {
+    "category": "browser-automation",
+    "provisional": true,
+    "subcategory": null,
+    "zh": ""
+  },
   "tukuaiai/vibe-coding-cn": {
     "category": "tutorials",
     "subcategory": "llm-cn",
@@ -4468,6 +4684,12 @@
     "category": "crawler-publish",
     "subcategory": "crawler",
     "zh": "Source code for the X Recommendation Algorithm"
+  },
+  "uber/ADR": {
+    "category": "ai-agents",
+    "provisional": true,
+    "subcategory": "generic",
+    "zh": ""
   },
   "uditgoenka/autoresearch": {
     "category": "skills-mcp",
@@ -4790,6 +5012,12 @@
     "category": "kb-productivity",
     "subcategory": "note",
     "zh": "EchoTrace 是一个本地、安全的微信聊天记录导出、分析与年度报告生成工具 | EchoTrace is a local, secure tool for exporting, analyzing, and generating annual reports of WeChat chat records"
+  },
+  "yetone/alma": {
+    "category": "ai-agents",
+    "provisional": true,
+    "subcategory": "generic",
+    "zh": ""
   },
   "yibie/awesome-jev": {
     "category": "tutorials",

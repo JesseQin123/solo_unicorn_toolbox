@@ -22,7 +22,44 @@ entries below, edit the classification and Chinese description in the manifest, 
 the provisional flag and rebuild. Keep hand-written notes above these markers.
 
 <!-- review:start -->
-_暂无待复核项目 · No pending reviews._
+- https://github.com/a2ui-project/a2ui  — ai-agents
+- https://github.com/agentthink/terratwin-skill  — skills-mcp
+- https://github.com/andrewalumkal/VisualLearning.Skill  — skills-mcp
+- https://github.com/bendlang/bend  — misc
+- https://github.com/boraiks/illustrate  — skills-mcp
+- https://github.com/cn-vhql/StoryCraft  — ai-agents
+- https://github.com/data-privacy-stack/presidio  — misc
+- https://github.com/DaxPerera/after-effects-mcp  — multimedia
+- https://github.com/doorlessai/stickman-video-director  — multimedia
+- https://github.com/EL4CTEO/blender-skills  — multimedia
+- https://github.com/gaopengbin/geo-downloader  — misc
+- https://github.com/goldmansachs/gs-quant  — finance-career
+- https://github.com/google/filament  — misc
+- https://github.com/google/magika  — misc
+- https://github.com/google/meridian  — misc
+- https://github.com/google/or-tools  — misc
+- https://github.com/HarleyCoops/Math-To-Manim  — multimedia
+- https://github.com/HKUDS/DeepTutor  — rag-kg-memory
+- https://github.com/Jakeschincariol/youtube-agent-skill  — skills-mcp
+- https://github.com/JesseQin123/solo_unicorn_toolbox  — tutorials
+- https://github.com/meowsora/bloub  — multimedia
+- https://github.com/microsoft/table-transformer  — multimedia
+- https://github.com/modelscope/FunASR  — multimedia
+- https://github.com/motiful/product-shots  — multimedia
+- https://github.com/NVIDIA-NeMo/Curator  — backend-infra
+- https://github.com/NVIDIA/cuopt  — misc
+- https://github.com/NVIDIA/garak  — backend-infra
+- https://github.com/NVIDIA/NeMo-Retriever  — misc
+- https://github.com/NVlabs/nanolize  — multimedia
+- https://github.com/openai/openai-live-esp32  — multimedia
+- https://github.com/paperless-ngx/paperless-ngx  — multimedia
+- https://github.com/petergpt/cpp-3d-styles  — multimedia
+- https://github.com/pretzelai/openlingo  — misc
+- https://github.com/RezAIT00/agent-demos  — ai-agents
+- https://github.com/SourceWeft/SourceWeft  — rag-kg-memory
+- https://github.com/tu95/Skypro  — browser-automation
+- https://github.com/uber/ADR  — ai-agents
+- https://github.com/yetone/alma  — ai-agents
 <!-- review:end -->
 
 ## 处理记录 / Sweep history
